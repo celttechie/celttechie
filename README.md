@@ -8,9 +8,11 @@ I build software, automation, and virtualization platforms for regulated environ
 ### Featured Engineering & Open Source
 | Project | Focus | Highlights |
 | :--- | :--- | :--- |
-| [**uds-vm-operator**](https://github.com/celttechie/uds-vm-operator) & [**KubeVirt CDI #4340**](https://github.com/kubevirt/containerized-data-importer/pull/4340) | KubeVirt / Zarf / Lula | Air-gap Kubernetes VM operator & CLI (`Python kopf` → `Go controller-runtime`) with NIST 800-53 OSCAL validation, plus upstream CDI upload checksum validation |
+| [**airgap-build-factory**](https://github.com/celttechie/airgap-build-factory) | Air-Gap CI/CD / K3s / Kyverno CEL | Two-enclave (`low-side` → `high-side`) CDS build factory with Kyverno v1.20 CEL DISA STIG/Cosign & MITRE SAF NIST 800-53 evidence, Prometheus/Grafana telemetry, and offline local-LLM RCA triage |
+| [**uds-vm-operator**](https://github.com/celttechie/uds-vm-operator) & [**KubeVirt CDI #4340**](https://github.com/kubevirt/containerized-data-importer/pull/4340) | Go / KubeVirt / Zarf | Air-gap Kubernetes VM operator & CLI (`Python kopf` → `Go controller-runtime`) with NIST 800-53 OSCAL validation, plus upstream CDI upload checksum validation |
+| [**enterprise-ha-platform**](https://github.com/celttechie/enterprise-ha-platform) | AWS EKS / OpenTofu / Postgres | Multi-AZ AWS EKS (IRSA / Pod Identity, EBS CSI), GCP GKE & KVM platform with OpenTofu IaC, CloudNative-PG HA PostgreSQL, KEDA autoscaling, and GitOps chaos drills |
+| [**tactical-edge-gateway**](https://github.com/celttechie/tactical-edge-gateway) & [**tactical-edge-sdn**](https://github.com/celttechie/tactical-edge-sdn) | Edge / DDIL / Netlink | Async Python MAVLink/ROS2 → TAK/CoT gateway & WireGuard/FRRouting/Netlink SD-WAN with Zarf / Kyverno CEL / MITRE SAF / CDS |
 | [**openshift-ai-infrastructure**](https://github.com/celttechie/openshift-ai-infrastructure) & [**openshift-sno-lab**](https://github.com/celttechie/openshift-sno-lab) | OpenShift / VFIO / vLLM | OpenTofu SNO (`<10ms` etcd fsync), PCIe VFIO GPU passthrough, NVIDIA CDI & vLLM Day-2 runbooks |
-| [**tactical-edge-gateway**](https://github.com/celttechie/tactical-edge-gateway) & [**tactical-edge-sdn**](https://github.com/celttechie/tactical-edge-sdn) | Edge / DDIL / Netlink | Async Python MAVLink/ROS2 → TAK/CoT gateway & WireGuard/FRRouting/Netlink SD-WAN with Zarf/Lula |
 | [**FROGlib**](https://github.com/FROG3160/FROGLib) *(Team 3160)* | Robotics / Python | 10+ years mentoring FIRST Robotics; swerve kinematics, AprilTags vision & CTRE Phoenix 6 motor simulation |
 
 ### Background Highlights
@@ -20,4 +22,4 @@ I build software, automation, and virtualization platforms for regulated environ
 * **U.S. Air Force (`1991–1995`):** E-3 Sentry (AWACS) radar specialist — **Honor Graduate (99% avg)** & **Senior Airman Below-the-Zone**. U.S. Citizen, clearance-eligible.
 
 **Production Core:** Python (Flask, Plotly Dash, Pandas, SQLAlchemy) · PHP · PostgreSQL · Linux (RHEL/Ubuntu) · KVM/Libvirt · VMware ESXi · OpenStack · Ansible · Ceph  
-**Active Lab & Open Source:** Go · KubeVirt / CDI · OpenShift / Kubernetes · OpenTofu · Zarf / Lula (OSCAL)
+**Active Lab & Open Source:** Go · AWS EKS / K3s / OpenShift · KubeVirt / CDI · OpenTofu · Kyverno CEL / MITRE SAF · Zarf / Lula (OSCAL)
